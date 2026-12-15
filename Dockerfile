@@ -2,7 +2,7 @@ FROM eclipse-temurin:25-jre-alpine AS build
 
 ARG TARGETARCH
 
-ENV PAPER_CI_URL=https://fill-data.papermc.io/v1/objects/ad51e20a08f65ba808db3a7d22e39c780a6e26c948232262a23ffcd7715e7215/paper-26.4-67.jar
+ENV PAPER_CI_URL=https://fill-data.papermc.io/v1/objects/28ba4b3342c4fe2396e8798ace8a924e61798cef0efbf4547244ba3d5a65864b/paper-26.4-70.jar
 ENV RCON_URL=https://github.com/itzg/rcon-cli/releases/download/1.10.0/rcon-cli_1.10.0_linux_${TARGETARCH}.tar.gz
 
 WORKDIR /opt/minecraft
